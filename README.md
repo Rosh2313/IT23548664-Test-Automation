@@ -1,4 +1,4 @@
-# ITPM-Assignment-01-Test-Automation
+# ITPM-Assignment-01-opton-01-Test-Automation
 
 ## Student Information
 - Student ID: IT23548664  
@@ -70,14 +70,11 @@ git clone https://github.com/Rosh2313/IT23548664-Test-Automation.git
 
 Open a new terminal
 
-Navigate to the project folder
-cd IT23548664-Test-Automation
-
 Install dependencies
 pip install -U pip
 pip install playwright openpyxl
 
- Install Playwright browsers
+Install Playwright browsers
 playwright install
 
 How to Run the Tests
@@ -98,3 +95,5 @@ Enters inputs into the system
 Captures Sinhala output
 Compares Expected vs Actual output
 Updates Excel with PASS / FAIL results
+
+make sure your actual output column and staus column to be empty
